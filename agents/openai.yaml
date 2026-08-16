@@ -1,0 +1,4 @@
+interface:
+  display_name: "获客型开头"
+  short_description: "为短视频、图文和广告写出能圈准客户并促进咨询的开头"
+  default_prompt: "使用 $write-lead-gen-hooks 为我的内容写一组能吸引目标客户并促进咨询的开头。"
